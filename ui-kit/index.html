@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Kit | Sistema de Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header>
+            <h1>Librería de Componentes UI</h1>
+            <p>
+                Sistema de Rescate Animal 
+            </p>
+        </header>
+
+        <!-- SECCIÓN 1: BOTONES -->
+        <section class="seccion">
+            <h2>1. Botones</h2>
+            <p>Componentes para realizar diferentes acciones.</p>
+
+            <div class="grupo-botones">
+                <button type="button" class="btn btn-primario">
+                    Primario
+                </button>
+
+                <button type="button" class="btn btn-secundario">
+                    Secundario
+                </button>
+
+                <button type="button" class="btn btn-peligro">
+                    Peligro
+                </button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: FORMULARIOS -->
+        <section class="seccion">
+            <h2>2. Formularios</h2>
+            <p>Campos reutilizables para registrar información.</p>
+
+            <form class="formulario">
+
+                <div class="form-grupo">
+                    <label for="nombre" class="form-label">
+                        Nombre del animal
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        class="form-control"
+                        placeholder="Ejemplo: Max"
+                        required
+                    >
+
+                    <small class="form-ayuda">
+                        Ingrese el nombre del animal.
+                    </small>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="tipo" class="form-label">
+                        Tipo de animal
+                    </label>
+
+                    <select
+                        id="tipo"
+                        name="tipo"
+                        class="form-control"
+                        required
+                    >
+                        <option value="">Seleccione una opción</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="descripcion" class="form-label">
+                        Descripción
+                    </label>
+
+                    <textarea
+                        id="descripcion"
+                        name="descripcion"
+                        class="form-control"
+                        rows="4"
+                        placeholder="Describa la situación del animal"
+                    ></textarea>
+                </div>
+
+                <button type="button" class="btn btn-primario">
+                    Registrar información
+                </button>
+
+            </form>
+        </section>
+
+        <!-- SECCIÓN 3: TARJETAS -->
+        <section class="seccion">
+            <h2>3. Tarjetas de animales</h2>
+            <p>Presentación de animales registrados en el sistema.</p>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3 class="tarjeta-titulo">Max</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Perro rescatado que necesita atención
+                            veterinaria y un hogar temporal.
+                        </p>
+
+                        <div class="tarjeta-pie">
+                            <span class="badge badge-alta">
+                                Prioridad alta
+                            </span>
+
+                            <button type="button" class="btn btn-primario">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3 class="tarjeta-titulo">Luna</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Gata encontrada en buen estado.
+                            Se encuentra en proceso de adopción.
+                        </p>
+
+                        <div class="tarjeta-pie">
+                            <span class="badge badge-media">
+                                Prioridad media
+                            </span>
+
+                            <button type="button" class="btn btn-secundario">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="tarjeta-contenido">
+                        <h3 class="tarjeta-titulo">Rocky</h3>
+
+                        <p class="tarjeta-descripcion">
+                            Perro rescatado y recuperado.
+                            Actualmente disponible para adopción.
+                        </p>
+
+                        <div class="tarjeta-pie">
+                            <span class="badge badge-baja">
+                                Prioridad baja
+                            </span>
+
+                            <button type="button" class="btn btn-primario">
+                                Ver detalles
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: BADGES -->
+        <section class="seccion">
+            <h2>4. Indicadores de prioridad</h2>
+
+            <p>
+                Etiquetas utilizadas para identificar
+                la prioridad de los rescates.
+            </p>
+
+            <div class="grupo-badges">
+                <span class="badge badge-alta">
+                    Prioridad alta
+                </span>
+
+                <span class="badge badge-media">
+                    Prioridad media
+                </span>
+
+                <span class="badge badge-baja">
+                    Prioridad baja
+                </span>
+            </div>
+        </section>
+
+        <footer>
+            <p>
+                Librería de Componentes UI
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

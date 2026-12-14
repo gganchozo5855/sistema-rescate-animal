@@ -1,0 +1,334 @@
+
+/*  1. DESIGN SYSTEM - VARIABLES CSS*/
+
+
+:root {
+    /* Colores principales */
+    --color-primario: #2563eb;
+    --color-secundario: #64748b;
+    --color-peligro: #dc2626;
+
+    /* Colores de estados */
+    --color-exito: #16a34a;
+    --color-advertencia: #f59e0b;
+
+    /* Colores generales */
+    --color-fondo: #f8fafc;
+    --color-superficie: #ffffff;
+    --color-texto: #1e293b;
+    --color-borde: #cbd5e1;
+
+    /* Tipografia */
+    --fuente-principal: Arial, Helvetica, sans-serif;
+
+    /* Espaciado y bordes */
+    --radio-borde: 8px;
+    --espaciado-base: 16px;
+}
+
+
+/*  2. ESTILOS GENERALES*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.seccion {
+    margin-bottom: 40px;
+}
+
+.seccion h2 {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-borde);
+}
+
+
+/* 3. COMPONENTES - BOTONES */
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px solid transparent;
+    border-radius: var(--radio-borde);
+    font-family: var(--fuente-principal);
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Boton primario */
+
+.btn-primario {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+.btn-primario:hover {
+    background-color: #1d4ed8;
+}
+
+/* Boton secundario */
+
+.btn-secundario {
+    background-color: var(--color-secundario);
+    color: white;
+}
+
+.btn-secundario:hover {
+    background-color: #475569;
+}
+
+/* Boton peligro */
+
+.btn-peligro {
+    background-color: var(--color-peligro);
+    color: white;
+}
+
+.btn-peligro:hover {
+    background-color: #b91c1c;
+}
+
+/* Estado focus */
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-advertencia);
+    outline-offset: 3px;
+}
+
+/* Contenedor de botones */
+
+.grupo-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/*  4. COMPONENTES - FORMULARIOS */
+
+.form-grupo {
+    margin-bottom: var(--espaciado-base);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    background-color: var(--color-superficie);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+/* Estado focus */
+
+.form-control:focus {
+    border-color: var(--color-primario);
+    outline: 2px solid var(--color-primario);
+    outline-offset: 2px;
+}
+
+/* Texto de ayuda */
+
+.form-ayuda {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+    color: var(--color-secundario);
+}
+
+/* Contenedor del formulario */
+
+.formulario {
+    max-width: 500px;
+    padding: 24px;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+}
+
+
+/*  5. COMPONENTES - TARJETAS */
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    overflow: hidden;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Imagen de la tarjeta */
+
+.tarjeta-imagen {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Contenido */
+
+.tarjeta-contenido {
+    padding: 20px;
+}
+
+.tarjeta-titulo {
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.tarjeta-descripcion {
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: var(--color-secundario);
+}
+
+/* Pie de tarjeta */
+
+.tarjeta-pie {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+
+/*  6. COMPONENTES - BADGES */
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Prioridad alta */
+
+.badge-alta {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Prioridad media */
+
+.badge-media {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* Prioridad baja */
+
+.badge-baja {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Contenedor de badges */
+
+.grupo-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/*  7. DISEÑO RESPONSIVE */
+
+/* Tablets */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 16px;
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .formulario {
+        max-width: 100%;
+    }
+}
+
+/* Celulares */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .grupo-botones {
+        flex-direction: column;
+    }
+
+    .grupo-botones .btn {
+        width: 100%;
+    }
+
+    .tarjeta-contenido {
+        padding: 16px;
+    }
+
+    .formulario {
+        padding: 16px;
+    }
+}
