@@ -1,13 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Listado de casos de rescate animal registrados.">
     <title>Casos registrados | Rescate Animal</title>
+    <link rel="stylesheet" href="ui-kit/style.css">
 </head>
+
 <body>
-    <header>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
         <img
             src="assets/img/logo-rescate.png"
             alt="Logo del Sistema de Control de Rescate y Adopción Animal"
@@ -18,8 +24,12 @@
 
         <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="reportar.html">Reportar rescate</a></li>
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+                <li>
+                    <a href="reportar.html">Reportar rescate</a>
+                </li>
                 <li>
                     <a href="rescates.html" aria-current="page">
                         Casos registrados
@@ -27,93 +37,172 @@
                 </li>
             </ul>
         </nav>
+
     </header>
 
-    <main>
-        <section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor">
+
+        <!-- TABLA DE CASOS REGISTRADOS -->
+        <section class="seccion">
+
             <h2>Casos de rescate registrados</h2>
+
             <p>
                 En esta sección se presentan los animales registrados
                 y el estado actual de cada caso.
             </p>
 
-            <table>
-                <caption>Listado de casos registrados</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Código</th>
-                        <th scope="col">Nombre provisional</th>
-                        <th scope="col">Categoría</th>
-                        <th scope="col">Urgencia</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>RC-001</td>
-                        <td>Max</td>
-                        <td>Perro</td>
-                        <td>Alta</td>
-                        <td>En tratamiento</td>
-                    </tr>
-                    <tr>
-                        <td>RC-002</td>
-                        <td>Luna</td>
-                        <td>Gato</td>
-                        <td>Media</td>
-                        <td>Bajo observación</td>
-                    </tr>
-                    <tr>
-                        <td>RC-003</td>
-                        <td>Sin nombre</td>
-                        <td>Fauna silvestre</td>
-                        <td>Baja</td>
-                        <td>En recuperación</td>
-                    </tr>
-                    <tr>
-                        <td>RC-004</td>
-                        <td>Rocky</td>
-                        <td>Perro</td>
-                        <td>Media</td>
-                        <td>Disponible para adopción</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="tabla-responsive">
+
+                <table class="tabla-rescates">
+
+                    <caption>Listado de casos registrados</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Código</th>
+                            <th scope="col">Nombre provisional</th>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Urgencia</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>RC-001</td>
+                            <td>Max</td>
+                            <td>Perro</td>
+                            <td>Alta</td>
+                            <td>En tratamiento</td>
+                        </tr>
+
+                        <tr>
+                            <td>RC-002</td>
+                            <td>Luna</td>
+                            <td>Gato</td>
+                            <td>Media</td>
+                            <td>Bajo observación</td>
+                        </tr>
+
+                        <tr>
+                            <td>RC-003</td>
+                            <td>Sin nombre</td>
+                            <td>Fauna silvestre</td>
+                            <td>Baja</td>
+                            <td>En recuperación</td>
+                        </tr>
+
+                        <tr>
+                            <td>RC-004</td>
+                            <td>Rocky</td>
+                            <td>Perro</td>
+                            <td>Media</td>
+                            <td>Disponible para adopción</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
         </section>
 
-        <section>
+
+        <!-- INFORMACIÓN DE SEGUIMIENTO -->
+        <section class="seccion">
+
             <h2>Información de seguimiento</h2>
 
-            <article>
-                <h3>Casos de urgencia alta</h3>
-                <p>
-                    Los casos clasificados con urgencia alta requieren
-                    atención veterinaria inmediata.
-                </p>
-            </article>
+            <div class="contenedor-tarjetas">
 
-            <article>
-                <h3>Animales en recuperación</h3>
-                <p>
-                    Los animales en recuperación permanecen bajo observación
-                    hasta recibir el alta veterinaria.
-                </p>
-            </article>
+                <!-- TARJETA 1 -->
+                <article class="tarjeta">
 
-            <article>
-                <h3>Proceso de adopción</h3>
-                <p>
-                    Los animales disponibles para adopción pueden iniciar
-                    el proceso de asignación de un nuevo hogar.
-                </p>
-            </article>
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">
+                            Casos de urgencia alta
+                        </h3>
+
+                        <p class="tarjeta-descripcion">
+                            Los casos clasificados con urgencia alta
+                            requieren atención veterinaria inmediata.
+                        </p>
+
+                        <span class="badge badge-alta">
+                            Prioridad alta
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TARJETA 2 -->
+                <article class="tarjeta">
+
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">
+                            Animales en recuperación
+                        </h3>
+
+                        <p class="tarjeta-descripcion">
+                            Los animales en recuperación permanecen
+                            bajo observación hasta recibir el alta
+                            veterinaria.
+                        </p>
+
+                        <span class="badge badge-media">
+                            En seguimiento
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- TARJETA 3 -->
+                <article class="tarjeta">
+
+                    <div class="tarjeta-contenido">
+
+                        <h3 class="tarjeta-titulo">
+                            Proceso de adopción
+                        </h3>
+
+                        <p class="tarjeta-descripcion">
+                            Los animales disponibles para adopción
+                            pueden iniciar el proceso de asignación
+                            de un nuevo hogar.
+                        </p>
+
+                        <span class="badge badge-baja">
+                            Disponible
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
         </section>
+
     </main>
 
+
+    <!-- PIE DE PÁGINA -->
     <footer>
         <p>
             Sistema de Control de Rescate y Adopción Animal.
         </p>
     </footer>
+
 </body>
 </html>

@@ -1,13 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Formulario para registrar un nuevo caso de rescate animal.">
     <title>Reportar rescate | Rescate Animal</title>
+    <link rel="stylesheet" href="ui-kit/style.css">
 </head>
+
 <body>
-    <header>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
         <img
             src="assets/img/logo-rescate.png"
             alt="Logo del Sistema de Control de Rescate y Adopción Animal"
@@ -18,101 +24,178 @@
 
         <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="index.html">Inicio</a></li>
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+
                 <li>
                     <a href="reportar.html" aria-current="page">
                         Reportar rescate
                     </a>
                 </li>
-                <li><a href="rescates.html">Casos registrados</a></li>
+
+                <li>
+                    <a href="rescates.html">Casos registrados</a>
+                </li>
             </ul>
         </nav>
+
     </header>
 
-    <main>
-        <section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor">
+
+        <section class="seccion">
+
             <h2>Registrar un nuevo rescate</h2>
+
             <p>
-                Complete la información para registrar el caso y facilitar
-                la atención del animal.
+                Complete la información para registrar el caso
+                y facilitar la atención del animal.
             </p>
 
-            <form action="#" method="post">
-                <p>
-                    <label for="nombre">Nombre provisional o título del caso:</label>
+
+            <!-- FORMULARIO DE RESCATE -->
+            <form action="#" method="post" class="formulario">
+
+                <!-- NOMBRE DEL ANIMAL -->
+                <div class="form-grupo">
+
+                    <label for="nombre" class="form-label">
+                        Nombre provisional o título del caso:
+                    </label>
+
                     <input
                         type="text"
                         id="nombre"
                         name="nombre"
+                        class="form-control"
                         required
                     >
-                </p>
 
-                <p>
-                    <label for="categoria">Categoría:</label>
-                    <select id="categoria" name="categoria" required>
-                        <option value="">Seleccione una categoría</option>
+                </div>
+
+
+                <!-- CATEGORÍA -->
+                <div class="form-grupo">
+
+                    <label for="categoria" class="form-label">
+                        Categoría:
+                    </label>
+
+                    <select
+                        id="categoria"
+                        name="categoria"
+                        class="form-control"
+                        required
+                    >
+                        <option value="">
+                            Seleccione una categoría
+                        </option>
+
                         <option value="perro">Perro</option>
                         <option value="gato">Gato</option>
-                        <option value="fauna-silvestre">Fauna silvestre</option>
+                        <option value="fauna-silvestre">
+                            Fauna silvestre
+                        </option>
+
                     </select>
-                </p>
 
-                <fieldset>
-                    <legend>Nivel de urgencia médica</legend>
+                </div>
 
-                    <input
-                        type="radio"
-                        id="urgencia-alta"
-                        name="urgencia"
-                        value="alta"
-                        required
-                    >
-                    <label for="urgencia-alta">Alta</label>
 
-                    <input
-                        type="radio"
-                        id="urgencia-media"
-                        name="urgencia"
-                        value="media"
-                    >
-                    <label for="urgencia-media">Media</label>
+                <!-- NIVEL DE URGENCIA -->
+                <fieldset class="form-grupo">
 
-                    <input
-                        type="radio"
-                        id="urgencia-baja"
-                        name="urgencia"
-                        value="baja"
-                    >
-                    <label for="urgencia-baja">Baja</label>
+                    <legend class="form-label">
+                        Nivel de urgencia médica
+                    </legend>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="urgencia-alta"
+                            name="urgencia"
+                            value="alta"
+                            required
+                        >
+                        <label for="urgencia-alta">Alta</label>
+                    </div>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="urgencia-media"
+                            name="urgencia"
+                            value="media"
+                        >
+                        <label for="urgencia-media">Media</label>
+                    </div>
+
+                    <div>
+                        <input
+                            type="radio"
+                            id="urgencia-baja"
+                            name="urgencia"
+                            value="baja"
+                        >
+                        <label for="urgencia-baja">Baja</label>
+                    </div>
+
                 </fieldset>
 
-                <p>
-                    <label for="descripcion">
+
+                <!-- DESCRIPCIÓN -->
+                <div class="form-grupo">
+
+                    <label for="descripcion" class="form-label">
                         Descripción del estado del animal:
                     </label>
-                    <br>
+
                     <textarea
                         id="descripcion"
                         name="descripcion"
                         rows="6"
-                        cols="50"
+                        class="form-control"
                         required
                     ></textarea>
-                </p>
 
-                <p>
-                    <button type="submit">Registrar caso</button>
-                    <button type="reset">Limpiar formulario</button>
-                </p>
+                </div>
+
+
+                <!-- BOTONES -->
+                <div class="grupo-botones">
+
+                    <button
+                        type="submit"
+                        class="btn btn-primario"
+                    >
+                        Registrar caso
+                    </button>
+
+                    <button
+                        type="reset"
+                        class="btn btn-secundario"
+                    >
+                        Limpiar formulario
+                    </button>
+
+                </div>
+
             </form>
+
         </section>
+
     </main>
 
+
+    <!-- PIE DE PÁGINA -->
     <footer>
         <p>
             Sistema de Control de Rescate y Adopción Animal.
         </p>
     </footer>
+
 </body>
 </html>
