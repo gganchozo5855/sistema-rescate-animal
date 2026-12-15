@@ -1,4 +1,3 @@
-
 /*  1. DESIGN SYSTEM - VARIABLES CSS*/
 
 
@@ -44,7 +43,9 @@ body {
     line-height: 1.6;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     margin-top: 0;
 }
 
@@ -198,7 +199,7 @@ h1, h2, h3 {
     border-radius: var(--radio-borde);
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+        box-shadow 0.3s ease;
 }
 
 .tarjeta:hover {
@@ -331,4 +332,118 @@ h1, h2, h3 {
     .formulario {
         padding: 16px;
     }
+}
+
+/* 8. LAYOUT GENERAL DEL SISTEMA */
+
+.encabezado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    margin-bottom: 32px;
+    background-color: var(--color-superficie);
+    border-radius: var(--radio-borde);
+}
+
+.encabezado img {
+    max-width: 100%;
+    height: auto;
+}
+
+.encabezado h1 {
+    text-align: center;
+    margin: 0;
+}
+
+.encabezado nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.encabezado nav a {
+    color: var(--color-primario);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.encabezado nav a:hover {
+    text-decoration: underline;
+}
+
+.encabezado nav a:focus-visible {
+    outline: 3px solid var(--color-advertencia);
+    outline-offset: 4px;
+}
+
+.encabezado nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+/* 9. ESTILOS DEL PIE DE PAGINA */
+
+footer {
+    text-align: center;
+    padding: 24px;
+    margin-top: 40px;
+    color: var(--color-secundario);
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* 10. CENTRADO DEL FORMULARIO */
+
+.formulario {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 11. TABLA DE RESCATES */
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 32px;
+    border-radius: var(--radio-borde);
+    border: 1px solid var(--color-borde);
+}
+
+.tabla-rescates {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background-color: var(--color-superficie);
+}
+
+.tabla-rescates th,
+.tabla-rescates td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.tabla-rescates th {
+    background-color: var(--color-primario);
+    color: white;
+    font-weight: bold;
+}
+
+.tabla-rescates tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+.tabla-rescates tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+.tabla-rescates tbody tr:last-child td {
+    border-bottom: none;
 }
